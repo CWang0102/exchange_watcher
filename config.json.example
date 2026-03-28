@@ -1,0 +1,14 @@
+{
+    "base": "EUR",
+    "symbols": ["AUD", "USD", "CNY"],
+    "thresholds": {
+        "AUD_TO_CNY": 4.80,
+        "USD_TO_CNY": 6.85
+    },
+    "email": {
+        "smtp_server": "smtp.qq.com",
+        "smtp_port": 587
+    },
+    "cron_schedule": "0 */8 * * *",
+    "request_limit_monthly": 100
+}
